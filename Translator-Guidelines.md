@@ -16,7 +16,7 @@ There are few **basic requirements** for F&E translations:
 
 8. Be ready to maintain your translations in the future, as every new version brings a bundle of new lines or line amends.
 
-9. All the translation assets (new fonts, translated sprites and sounds, etc.) should be placed inside game/mod_assets and game/tl/<main_code>/mod_assets directories or their sub-directories and can't directly replace any of the existing game or mod files. Please see to name them respective to the language you are translating. Example: ch_30_spanish
+9. All the translation assets (new fonts, translated sprites and sounds, etc.) should be placed inside `game/mod_assets` and `game/tl/<main_code>/mod_assets` directories or their sub-directories and can't directly replace any of the existing game or mod files. Please see to name them respective to the language you are translating. Example: ch_30_spanish
 
 10. Give credit where credit is due! Mention **all the people** who worked on your translation. Their & your names will be added to the credits right after your translation is approved. If your team has a name, be proud to mention it as well. We don't accept help from leaders who don't respect their team's job.
 
