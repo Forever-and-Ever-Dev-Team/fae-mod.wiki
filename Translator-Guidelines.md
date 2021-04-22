@@ -26,7 +26,7 @@ There are few **basic requirements** for F&E translations:
 3. Go to `/game/tl/<your_lang_code>`. Here will be translation files to edit.
 4. Open `game/greetings.rpy` and make a copy of the topic `s_greeting_3_eng` for your language and name it `s_gretting_3_<main code>`
 5. Open `game/poems.rpy` and add values `title['<main code>']` and `test['<main code>']` with translations for each poem to their objects.
-7. Get the attention of the F&E leads to submit your translated files & fonts, you can get their attention on our discord here https://discord.gg/ZqfEddFKux
+7. Get the attention of the F&E leads to submit your translated files & fonts, you can get their attention on our discord here https://discord.gg/ZqfEddFKux they will assist with the merge if dialog is approved  
 
 ## How can I test out my translation
 This section requires the _basic knowledge of Python coding_. If you doesn't have it, be sure to ask a project coder for some help
