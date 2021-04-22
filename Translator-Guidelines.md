@@ -44,3 +44,7 @@ You can also define your oven variables or override the existing ones inside `tr
 ## What if Sayori's name is controversial in my language?
 You should notice the coders if your language has any controversies in spelling Sayori's name, since the mod supports changing the spelling as an option, and suggest all the possible variants of the spelling.
 This feature comes from the first versions of F&E that had Russian, a language with such controversies. You can use its definition string in `langs.rpy` as an example of a language using this 'multi-naming' system. Pay your attention also on `s_name_list`. It is the list of **all the possible variants** of Sayori's name in all the languages, including the **variants that are possible due to technical limitations or allowed replacements** (_e.g. `Саёри` in Russian my be represented as `Саери`, because it's allowed by the spelling rules, though the latter variant isn't mentioned in the name alternatives)._ All the variants in this list should be in the **lowercase**.
+
+## Joining the F&E team to work on your translation along site the team! (Optional)  
+All Translation teams/workers are invited to apply to be apart of the main dev team so we can more closely work together say for clarification on dialog or English phrases. However you will be mostly "on your own" working on your receptive translation project.  
+You can apply though our app here: https://forms.gle/mNeWmi67k4HdrhyS7
